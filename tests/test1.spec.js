@@ -8,7 +8,7 @@ await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
 const title=await page.title();
 await page.screenshot({path:'tests/screenshot/firstss1.png'})
 console.log(title);
-await expect.soft(page).toHaveTitle("LoginPage Practice | Rahul Shetty Academy");
+await expect.soft(page).toHaveTitle("LoginPage Practise | Rahul Shetty Academy");
 
 await page.goto("https://www.facebook.com/");
 const ti1=await page.title();
